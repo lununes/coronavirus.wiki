@@ -52,6 +52,6 @@ Os arquivos JS são, na maior parte do tempo, chamados no final da página. O ob
 
 As animações utilizam a biblioteca [AOS - Animate on Scroll](https://michalsnik.github.io/aos/). Para utilizá-la, basta incluir o atributo data-aos="NOME-DA-TRANSICAO" ao elemento html que desejar.
 
-Ex: <div data-aos="fade-in" data-aos-duration="4000"></div>
+Ex: &lt;div data-aos="fade-in" data-aos-duration="4000"&gt;&lt;/div&gt;
 
 Os nomes das transições estão na página da Biblioteca. É possível configurar também outras características, como a duração da animação. Para maiores detalhes, acesse: https://github.com/michalsnik/aos#animations
