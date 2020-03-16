@@ -1,10 +1,19 @@
-## 1) Sobre o Github:
+## 1) Trabalhando com o GitHub:
+O GitHub é uma plataforma de hospedagem de código-fonte com controle de versão. Nela, podem ser compartilhados projetos públicos e privados.
+
+1) O primeiro passo é criar uma conta no GitHub. Faça isso acessando a [Página do Github] (https://github.com/).
+2) Uma vez criada a conta, informe seu usuário para que seja possível permitir o acesso à este projeto.
+3) Baixe o [GitHub Desktop] (https://desktop.github.com/) e instale.
+4) Com o acesso já fornecido pelo moderador, entre no GitHub Desktop e clique no botão Adicionar > Clonar repositório. Uma janela com a lista de repositórios existentes na sua conta aparecerá. Selecione o repositório coronavirus e observe o caminho da pasta local onde os arquivos serão criados.
+5) 
+
+## 2) Visualizando o conteúdo no ar: Github Pages:
 Link para acessar as páginas deste projeto: https://lununes.github.io/coronavirus/
 
 Cada aula será 1 arquivo html. Para visualizar o link de 1 aula, o endereço será: 
 https://lununes.github.io/coronavirus/aula1.html
 
-## 2) Sobre a grid utilizada
+## 3) Sobre a grid utilizada
 
 Neste projeto estamos utilizando o [Bootstrap 4.4](https://getbootstrap.com/) para construção das páginas. São utilizadas 12 colunas, responsivas, com alguns breakpoints específicos de acordo com determinadas resoluções de tela (telas pequenas como de smartphones, tablets, desktops pequenos e grandes). Para maiores informações, veja [a documentação no site do bootstrap] (https://getbootstrap.com/docs/4.4/layout/overview/) 
 
