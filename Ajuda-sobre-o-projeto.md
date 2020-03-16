@@ -54,4 +54,4 @@ As animações utilizam a biblioteca [AOS - Animate on Scroll](https://michalsni
 
 Ex: &lt;div data-aos="fade-in" data-aos-duration="4000"&gt;&lt;/div&gt;
 
-Os nomes das transições estão na página da Biblioteca. É possível configurar também outras características, como a duração da animação. Para maiores detalhes, acesse: https://github.com/michalsnik/aos#animations
+Os nomes das transições estão na página da Biblioteca mencionada acima. É possível configurar também outras características, como a duração da animação. Para maiores detalhes, acesse: https://github.com/michalsnik/aos#animations
