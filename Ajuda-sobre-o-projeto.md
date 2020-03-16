@@ -7,6 +7,12 @@ O GitHub é uma plataforma de hospedagem de código-fonte com controle de versã
 4) Com o acesso já fornecido pelo moderador, entre no GitHub Desktop e clique no botão Adicionar > Clonar repositório. Uma janela com a lista de repositórios existentes na sua conta aparecerá. Selecione o repositório coronavirus e observe o caminho da pasta local onde os arquivos serão criados.
 5) Após a clonagem, observe na sua pasta local a estrutura de pastas: css, img, js, lib. Os arquivos em html deverão ficar na raíz desta pasta clonada.
 
+### Atualizando os arquivos no repositório:
+
+Em seu GitHub Desktop, você verá na parte superior o nome do repositório e o branch que está operando (master):
+![](tutorial/img/github1.PNG)
+
+
 ## 2) Visualizando o conteúdo no ar: Github Pages:
 Link para acessar as páginas deste projeto: https://lununes.github.io/coronavirus/
 
