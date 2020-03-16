@@ -34,6 +34,8 @@ https://lununes.github.io/coronavirus/aula1.html
 
 Link para acessar a **página modelo** com alguns recursos visuais: https://lununes.github.io/coronavirus/tutorial/modelo.html
 
+Link para acessar exemplo de uma aula: https://lununes.github.io/coronavirus/tutorial/aula1.html
+
 ## 3) Sobre a grid utilizada
 
 Neste projeto estamos utilizando o [Bootstrap 4.4](https://getbootstrap.com/) para construção das páginas. São utilizadas 12 colunas, responsivas, com alguns breakpoints específicos de acordo com determinadas resoluções de tela (telas pequenas como de smartphones, tablets, desktops pequenos e grandes). Para maiores informações, veja [a documentação no site do bootstrap] (https://getbootstrap.com/docs/4.4/layout/overview/) 
