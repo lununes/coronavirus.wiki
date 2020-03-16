@@ -47,3 +47,11 @@ Para organizar visualmente a página foi elaborado 1 css geral da página chamad
 Para organizar os recursos visuais (isto é: accordions, boxes, linha do tempo, passafotos etc) foi criado um 1 css chamado **style-visual-resources.css**.
 
 Os arquivos JS são, na maior parte do tempo, chamados no final da página. O objetivo é se certificar que os objetos já tenham sido criados na página quando forem solicitados através do código js.
+
+## 4) Sobre as animações dos elementos
+
+As animações utilizam a biblioteca [AOS - Animate on Scroll](https://michalsnik.github.io/aos/). Para utilizá-la, basta incluir o atributo data-aos="NOME-DA-TRANSICAO" ao elemento html que desejar.
+
+Ex: <div data-aos="fade-in" data-aos-duration="4000"></div>
+
+Os nomes das transições estão na página da Biblioteca. É possível configurar também outras características, como a duração da animação. Para maiores detalhes, acesse: https://github.com/michalsnik/aos#animations
