@@ -10,7 +10,20 @@ O GitHub é uma plataforma de hospedagem de código-fonte com controle de versã
 ### Atualizando os arquivos no repositório:
 
 Em seu GitHub Desktop, você verá na parte superior o nome do repositório e o branch que está operando (master):
+
 ![](https://lununes.github.io/coronavirus/tutorial/img/github1.PNG)
+
+Ao atualizar qualquer arquivo na sua pasta local do projeto, ele aparecerá na área da lateral esquerda da sua janela. Clique no botão "commit to master". **Não de esqueça de dar um título** e, caso deseje, a descrição. Dar um título é importante porque é ele que aparece no seu histórico de atualizações.
+
+![](https://lununes.github.io/coronavirus/tutorial/img/github2.PNG)
+
+Comitado o projeto, aparecerá uma solicitação para que você empurre este commit para o repositório do Git, conforme a imagem a seguir. Basta clicar neste campo que ele executará esta ação:
+
+![](https://lununes.github.io/coronavirus/tutorial/img/github4.PNG)
+
+Pronto! Sua atualização foi uplodeada para o repositório!
+
+Para verificar se há atualizações no projeto, clique em "fetch origin". Se houver alguma atualização, ela aparecerá juntamente com uma solicitação para que você puxe as alterações que estão no ar para sua pasta local (pull from origin).
 
 
 ## 2) Visualizando o conteúdo no ar: Github Pages:
