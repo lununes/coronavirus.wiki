@@ -10,7 +10,7 @@ O GitHub é uma plataforma de hospedagem de código-fonte com controle de versã
 ### Atualizando os arquivos no repositório:
 
 Em seu GitHub Desktop, você verá na parte superior o nome do repositório e o branch que está operando (master):
-![](tutorial/img/github1.PNG)
+![](https://lununes.github.io/coronavirus/tutorial/img/github1.PNG)
 
 
 ## 2) Visualizando o conteúdo no ar: Github Pages:
