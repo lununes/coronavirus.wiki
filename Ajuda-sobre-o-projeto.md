@@ -1,9 +1,9 @@
 ## 1) Trabalhando com o GitHub:
 O GitHub é uma plataforma de hospedagem de código-fonte com controle de versão. Nela, podem ser compartilhados projetos públicos e privados.
 
-1) O primeiro passo é criar uma conta no GitHub. Faça isso acessando a [Página do Github] (https://github.com/).
+1) O primeiro passo é criar uma conta no GitHub. Faça isso acessando a [Página do Github](https://github.com/).
 2) Uma vez criada a conta, informe seu usuário para que seja possível permitir o acesso à este projeto.
-3) Baixe o [GitHub Desktop] (https://desktop.github.com/) e instale.
+3) Baixe o [GitHub Desktop](https://desktop.github.com/) e instale.
 4) Com o acesso já fornecido pelo moderador, entre no GitHub Desktop e clique no botão Adicionar > Clonar repositório. Uma janela com a lista de repositórios existentes na sua conta aparecerá. Selecione o repositório coronavirus e observe o caminho da pasta local onde os arquivos serão criados.
 5) 
 
